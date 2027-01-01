@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="140" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="140;110;140" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="160" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="960;900;960" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;190;160" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Shield / Pulse Lines -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 50 240 Q 300 180 600 230 T 1150 210">
+      <animate attributeName="d" values="M 50 240 Q 300 180 600 230 T 1150 210; M 50 220 Q 300 260 600 200 T 1150 230; M 50 240 Q 300 180 600 230 T 1150 210" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 50 70 Q 350 110 650 60 T 1150 85">
+      <animate attributeName="d" values="M 50 70 Q 350 110 650 60 T 1150 85; M 50 90 Q 350 50 650 95 T 1150 65; M 50 70 Q 350 110 650 60 T 1150 85" dur="12s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Higher Paint Order) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="128" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome AI Runtime Security
+    </text>
+    <text x="600" y="168" font-size="18" font-weight="500" fill="#94a3b8" letter-spacing="0.3">
+      Inline LLM Firewalls • MLDR • Agentic Guardrails • eBPF &amp; Kernel Isolation
+    </text>
+  </g>
+
+  <!-- Foreground Feature Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <g transform="translate(310, 205)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" opacity="0.9"/>
+      <text y="5" fill="#38bdf8">Prompt Injection Defense</text>
+    </g>
+    <g transform="translate(505, 205)">
+      <rect x="-80" y="-16" width="160" height="32" rx="16" fill="#0f172a" stroke="#818cf8" stroke-width="1.2" opacity="0.9"/>
+      <text y="5" fill="#818cf8">Agentic Tool Sandboxing</text>
+    </g>
+    <g transform="translate(695, 205)">
+      <rect x="-80" y="-16" width="160" height="32" rx="16" fill="#0f172a" stroke="#c084fc" stroke-width="1.2" opacity="0.9"/>
+      <text y="5" fill="#c084fc">PII &amp; Secret Redaction</text>
+    </g>
+    <g transform="translate(890, 205)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#0f172a" stroke="#34d399" stroke-width="1.2" opacity="0.9"/>
+      <text y="5" fill="#34d399">eBPF Workload Protection</text>
+    </g>
+  </g>
+</svg>
