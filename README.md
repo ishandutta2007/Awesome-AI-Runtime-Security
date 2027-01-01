@@ -73,43 +73,43 @@ The global AI runtime security and guardrails market is estimated at **$1.5B–$
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[LiteLLM Proxy (Guardrail Hooks)](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM Proxy (Guardrail Hooks)](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Centralized open-source LLM gateway routing with pluggable pre/post-call security guardrails, PII masking, and budget controls across 100+ model providers.
 
-- **[gVisor (Google)](https://github.com/google/gvisor)** [![GitHub stars](https://img.shields.io/github/stars/google/gvisor?style=social&color=white)](https://github.com/google/gvisor/stargazers)  
+- **[gVisor (Google)](https://github.com/google/gvisor)** [![GitHub_Stars](https://img.shields.io/github/stars/google/gvisor?style=social&color=white)](https://github.com/google/gvisor/stargazers)  
   User-space kernel sandboxing providing strong runtime workload isolation for untrusted AI inference, agentic code execution, and container workloads.
 
-- **[Falco (CNCF)](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco (CNCF)](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   Cloud-native runtime security engine using eBPF and kernel syscalls to detect anomalous process execution, unauthorized file reads, and container escapes inside AI inference and agent pods.
 
-- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
   Programmable open-source runtime toolkit for adding topical, safety, and security rails to conversational and tool-using LLM agents via Colang policies.
 
-- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
   Open-source Python runtime validation framework wrapping LLM calls with composable input/output guards to enforce structural integrity, safety, and compliance.
 
-- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
   eBPF-based security observability and runtime enforcement tool capable of blocking unauthorized network egress, shell spawns, and credential access by AI workloads at the kernel level.
 
-- **[Meta Llama Guard & Prompt Guard (Purple Llama)](https://github.com/meta-llama/PurpleLlama)** [![GitHub stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
+- **[Meta Llama Guard & Prompt Guard (Purple Llama)](https://github.com/meta-llama/PurpleLlama)** [![GitHub_Stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
   Open-source runtime safety classifiers and lightweight injection detectors designed to inspect user prompts, tool outputs, and model responses inline.
 
-- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Comprehensive open-source security toolkit offering modular pre- and post-inference scanners for prompt injection, PII anonymization, secrets detection, and toxicity filtering.
 
-- **[OpenLit](https://github.com/openlit/openlit)** [![GitHub stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
+- **[OpenLit](https://github.com/openlit/openlit)** [![GitHub_Stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
   OpenTelemetry-native AI runtime observability and guardrail platform offering real-time tracing, prompt/response evaluation, and inline security checks.
 
-- **[Alibi Detect (Seldon)](https://github.com/SeldonIO/alibi-detect)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/alibi-detect?style=social&color=white)](https://github.com/SeldonIO/alibi-detect/stargazers)  
+- **[Alibi Detect (Seldon)](https://github.com/SeldonIO/alibi-detect)** [![GitHub_Stars](https://img.shields.io/github/stars/SeldonIO/alibi-detect?style=social&color=white)](https://github.com/SeldonIO/alibi-detect/stargazers)  
   Open-source Python library focused on real-time outlier, adversarial input, and concept-drift detection for production ML and deep learning inference endpoints.
 
-- **[Rebuff](https://github.com/protectai/rebuff)** [![GitHub stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers)  
+- **[Rebuff](https://github.com/protectai/rebuff)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers)  
   Multi-layered self-hardening prompt-injection detector combining heuristics, LLM-based checks, vector similarity, and canary token leakage alerts.
 
-- **[Trail of Bits Fickling (Runtime Hook)](https://github.com/trailofbits/fickling)** [![GitHub stars](https://img.shields.io/github/stars/trailofbits/fickling?style=social&color=white)](https://github.com/trailofbits/fickling/stargazers)  
+- **[Trail of Bits Fickling (Runtime Hook)](https://github.com/trailofbits/fickling)** [![GitHub_Stars](https://img.shields.io/github/stars/trailofbits/fickling?style=social&color=white)](https://github.com/trailofbits/fickling/stargazers)  
   Open-source pickle bytecode analyzer and runtime safety hook that intercepts and blocks unsafe deserialization operations when ML models are loaded in production.
 
-- **[Vigil LLM](https://github.com/deadbits/vigil-llm)** [![GitHub stars](https://img.shields.io/github/stars/deadbits/vigil-llm?style=social&color=white)](https://github.com/deadbits/vigil-llm/stargazers)  
+- **[Vigil LLM](https://github.com/deadbits/vigil-llm)** [![GitHub_Stars](https://img.shields.io/github/stars/deadbits/vigil-llm?style=social&color=white)](https://github.com/deadbits/vigil-llm/stargazers)  
   Open-source runtime security scanner combining transformer classifiers, vector similarity, and heuristics to detect prompt injections and jailbreak attempts in real time.
 
 > **💡 Defense-in-Depth Architecture:** Combine **LiteLLM + LLM Guard** (inline prompt/response firewall) with **NVIDIA NeMo Guardrails** (programmable agent policies), **Falco / Tetragon** (eBPF workload runtime enforcement), and **gVisor** (execution isolation) for end-to-end open-source AI runtime security.
