@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI runtime security and guardrails market is estimated at **$1.5B–$2.5B+ in 2026–2027**, driven by rapid enterprise adoption of production LLMs, RAG pipelines, and autonomous AI agents. The sector is **moderately fragmented with rapid consolidation**, as hyperscalers and cybersecurity incumbents (such as Palo Alto Networks acquiring Protect AI and F5 acquiring CalypsoAI) integrate specialized runtime startups into broader CNAPP and AI security suites alongside fast-growing independent vendors.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks Prisma AIRS (AI Runtime Security)](https://paloaltonetworks.com)**  
-
-  Inline AI runtime security platform inspecting prompts, model responses, RAG data, and agent tool calls in real time to block prompt injections, data leaks, and malicious payloads.
-
-
-
-- **[Protect AI (Layer)](https://protectai.com)**  
-
-  Real-time AI runtime security solution providing continuous inference monitoring, prompt/response threat detection, and policy enforcement across enterprise LLM and ML deployments.
-
-
-
-- **[HiddenLayer (MLDR)](https://hiddenlayer.com)**  
-
-  Machine Learning Detection and Response (MLDR) platform protecting production AI models and inference pipelines against adversarial inputs, evasion, model extraction, and runtime tampering.
-
-
-
-- **[Lakera Guard](https://lakera.ai)**  
-
-  Sub-millisecond AI runtime firewall safeguarding LLM applications and autonomous agents against prompt injections, jailbreaks, system prompt leaks, and sensitive data exposure.
-
-
-
-- **[Aporia](https://aporia.com)**  
-
-  Real-time AI guardrails and runtime observability platform enabling organizations to enforce custom safety, hallucination, and privacy policies inline before responses reach end users.
-
-
-
-- **[Fiddler AI (Fiddler Guardrails)](https://fiddler.ai)**  
-
-  Enterprise AI observability and low-latency runtime guardrail suite detecting hallucinations, toxic outputs, PII leakage, and behavioral drift in production LLM pipelines.
-
-
-
-- **[Arthur AI (Arthur Shield)](https://arthur.ai)**  
-
-  Real-time LLM firewall and runtime monitoring layer blocking prompt attacks, PII exposure, and policy violations while tracking model performance and drift.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Enterprise AI security and governance platform offering model-agnostic runtime inference guardrails, real-time threat blocking, and centralized compliance audit trails.
-
-
-
-- **[Noma Security](https://noma.security)**  
-
-  Unified AI lifecycle security platform delivering AI Detection and Response (AIDR), runtime agentic access enforcement, and real-time protection against prompt and tool-call attacks.
-
-
-
-- **[Cisco AI Defense](https://cisco.com)**  
-
-  Network- and application-integrated AI runtime security solution enforcing continuous safety, security, and data-loss guardrails across multi-model enterprise AI traffic.
+| Product | Description | Starting Price | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Cisco AI Defense](https://cisco.com)** | Network- and application-integrated AI runtime security solution enforcing continuous safety, security, and data-loss guardrails across multi-model enterprise AI traffic. | `$1,500/mo (est. enterprise tier)` | 30-day enterprise PoC trial | `$53.8B+ annual rev (Cisco)` |
+| **[Palo Alto Networks Prisma AIRS](https://paloaltonetworks.com)** | Inline AI runtime security platform inspecting prompts, model responses, RAG data, and agent tool calls in real time to block prompt injections, data leaks, and malicious payloads. | `$1,200/mo (est. enterprise tier)` | 30-day free trial via cloud marketplace | `$8.0B+ ARR (Palo Alto Networks)` |
+| **[Protect AI (Layer)](https://protectai.com)** | Real-time AI runtime security solution providing continuous inference monitoring, prompt/response threat detection, and policy enforcement across enterprise LLM and ML deployments. | `$500/mo (Team tier)` | 14-day free trial; open-source LLM Guard free forever | `$700M acquisition (Palo Alto Networks)` |
+| **[HiddenLayer (MLDR)](https://hiddenlayer.com)** | Machine Learning Detection and Response (MLDR) platform protecting production AI models and inference pipelines against adversarial inputs, evasion, model extraction, and runtime tampering. | `$1,000/mo (est. Pro tier)` | 14-day guided PoC trial | `$500M–$1B valuation` |
+| **[Noma Security](https://noma.security)** | Unified AI lifecycle security platform delivering AI Detection and Response (AIDR), runtime agentic access enforcement, and real-time protection against prompt and tool-call attacks. | `$1,000/mo (est. Starter tier)` | 14-day free trial, full platform access | `$400M valuation` |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance platform offering model-agnostic runtime inference guardrails, real-time threat blocking, and centralized compliance audit trails. | `$500/mo (est. Team tier)` | 14-day free trial, sandbox access | `$180M acquisition (F5)` |
+| **[Fiddler AI (Fiddler Guardrails)](https://fiddler.ai)** | Enterprise AI observability and low-latency runtime guardrail suite detecting hallucinations, toxic outputs, PII leakage, and behavioral drift in production LLM pipelines. | `$0.002/trace (Developer tier)` | Free tier: sub-80ms Centor Guardrails (10k traces/mo) | `$68M+ funding (~$150M+ est. val)` |
+| **[Arthur AI (Arthur Shield)](https://arthur.ai)** | Real-time LLM firewall and runtime monitoring layer blocking prompt attacks, PII exposure, and policy violations while tracking model performance and drift. | `$49/mo (est. Team tier)` | Free forever: unlimited seats, 4 use cases, 12k inferences/mo | `$60M+ funding (~$150M+ est. val)` |
+| **[Lakera Guard](https://lakera.ai)** | Sub-millisecond AI runtime firewall safeguarding LLM applications and autonomous agents against prompt injections, jailbreaks, system prompt leaks, and sensitive data exposure. | `$99/mo (est. Pro tier)` | Community Plan: 10,000 requests/mo, 8,000-token limit | `$30M+ funding (~$100M+ est. val)` |
+| **[Aporia](https://aporia.com)** | Real-time AI guardrails and runtime observability platform enabling organizations to enforce custom safety, hallucination, and privacy policies inline before responses reach end users. | `$299/mo (est. Starter tier)` | 14-day free trial, Sandy sandbox access | `$30M+ funding (~$100M+ est. val)` |
 
 
 
